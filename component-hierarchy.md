@@ -85,8 +85,14 @@
     - `state.errors.stepForm`
 
 
+## Session
+- `SessionFormContainer` + `SessionForm`
+  - **Route:** `/login` and `/signup`
+  - **State:** `errors.login`
+
+
 ## Project Search
-- `ProjectSearchIndexContainer` + `ProjectSearchIndex`
+- `ProjectSearchContainer` + `ProjectSearch`
   - **Route:** '/'
   - State: `ui`
   - Components:
