@@ -205,6 +205,6 @@
       username: 'thai',
       img_url: 'https://...thai.jpg'
     }
-  } // end errors
-} // end data packpage object
+  } // end session
+} // end data package object
 ```
