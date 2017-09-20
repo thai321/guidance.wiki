@@ -38,3 +38,11 @@
 - Adequate styling
 - Smooth, bug-free navigation
 - Adquate and appropriate seeds to demonstrate the feature
+
+
+## Bonus
+### 9. Likes
+- `Users` can like projects
+
+### 10. Categories
+- Categorize `Projects`
