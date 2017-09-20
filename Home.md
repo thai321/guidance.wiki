@@ -2,7 +2,7 @@ Welcome to the guidance wiki!
 
 # Guidance Proposal
 
-[Guidance Heroku]() (this link doesn't work yet :P)
+[Guidance Heroku](https://guidance-app.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Wireframe](wireframe)
