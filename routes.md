@@ -18,7 +18,9 @@
 ### `steps`
 - `GET /api/steps` - returns relevant steps (filtered by `data/params`)
 - `POST /api/steps` - creates a step
-- `DELETE /api/steps`
+- `PATCH /api/steps/:id` - Update step with id
+- `DELETE /api/steps/:id`
+
 
 ### `comments`
 - `GET /api/comments` - return relevant comments (filtered by `data/params`)
